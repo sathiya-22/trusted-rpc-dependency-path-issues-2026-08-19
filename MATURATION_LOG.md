@@ -1,0 +1,1 @@
+- 2026-12-11: Added a dedicated automated test suite using Jest and TypeScript to validate RPC message validation, request routing, and payload serialization in the background and content scripts.
